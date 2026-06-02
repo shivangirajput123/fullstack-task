@@ -1,0 +1,25 @@
+body{
+    background:#f4f7fc;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.card{
+    border-radius:16px;
+}
+
+.card-header{
+    border-radius:16px 16px 0 0 !important;
+}
+
+.table tbody tr:hover{
+    background:#f8f9ff;
+}
+
+.btn{
+    border-radius:10px;
+}
+
+.form-control{
+    border-radius:10px;
+    height:50px;
+}
